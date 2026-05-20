@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BA9BDC942FBD58AD00197125 /* HotKey in Frameworks */ = {isa = PBXBuildFile; productRef = BA9BDC952FBD58AD00197125 /* HotKey */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		BA9BDC862FBD51FA00197125 /* PBSpeak.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PBSpeak.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BA9BDC942FBD58AD00197125 /* HotKey in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = PBSpeak;
 			packageProductDependencies = (
+				BA9BDC952FBD58AD00197125 /* HotKey */,
 			);
 			productName = PBSpeak;
 			productReference = BA9BDC862FBD51FA00197125 /* PBSpeak.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = BA9BDC7D2FBD51FA00197125;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				BA9BDC962FBD58AD00197125 /* XCRemoteSwiftPackageReference "HotKey" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = BA9BDC872FBD51FA00197125 /* Products */;
 			projectDirPath = "";
@@ -123,6 +132,25 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		BA9BDC962FBD58AD00197125 /* XCRemoteSwiftPackageReference "HotKey" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/soffes/HotKey";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.2.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BA9BDC952FBD58AD00197125 /* HotKey */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BA9BDC962FBD58AD00197125 /* XCRemoteSwiftPackageReference "HotKey" */;
+			productName = HotKey;
+		};
+/* End XCSwiftPackageProductDependency section */
 
 /* Begin XCBuildConfiguration section */
 		BA9BDC8F2FBD51FB00197125 /* Debug */ = {
